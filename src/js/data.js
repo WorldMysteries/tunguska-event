@@ -1,14 +1,9 @@
-/**
- * Тунгусский феномен — структурированные архивные данные (1908–2020)
- * Используется чистым JS для динамической генерации карточек, таймлайна и модальных окон.
- */
-
 export const IMAGES = {
-  taiga: '/src/assets/images/tunguska_hero_taiga_1796299271681.jpg',
-  kulik: '/src/assets/images/tunguska_kulik_expedition_1796299273127.jpg',
-  airburst: '/src/assets/images/tunguska_airburst_plate_1796299272845.jpg',
-  nightGlow: '/src/assets/images/tunguska_night_glow_1796299273776.jpg',
-  spherules: '/src/assets/images/tunguska_spherules_macro_1796299273783.jpg',
+  taiga: 'src/assets/images/tunguska_hero_taiga_1796299271681.jpg',
+  kulik: 'src/assets/images/tunguska_kulik_expedition_1796299273127.jpg',
+  airburst: 'src/assets/images/tunguska_airburst_plate_1796299272845.jpg',
+  nightGlow: 'src/assets/images/tunguska_night_glow_1796299273776.jpg',
+  spherules: 'src/assets/images/tunguska_spherules_macro_1796299273783.jpg',
 };
 
 export const TIMELINE_EVENTS = [
