@@ -1,10 +1,3 @@
-/**
- * Контроллер дополнительных HTML-страниц:
- * — hypotheses.html (Гипотезы и белые пятна)
- * — expeditions.html (Экспедиции и интерактивная карта эпицентра)
- * — archive.html (Первоисточники, поиск и таблица параметров)
- */
-
 import {
   TIMELINE_EVENTS,
   HYPOTHESES_DATA,
