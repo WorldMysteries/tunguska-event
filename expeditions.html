@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Экспедиции в тайгу — Тунгусский феномен 1908</title>
+    <meta
+      name="description"
+      content="Полевые экспедиции к эпицентру Тунгусского взрыва: Леонид Кулик (1927–1939), КСЭ и К. П. Флоренский (1958–1965), бурение озера Чеко (1991–2017)."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/css/style.css" />
+  </head>
+  <body data-page="expeditions">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">Тунгуска · 1908</a>
+
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="index.html" class="nav-link">Хронология</a>
+          <a href="hypotheses.html" class="nav-link">Гипотезы</a>
+          <a href="expeditions.html" class="nav-link is-active">Экспедиции</a>
+          <a href="archive.html" class="nav-link">Архив</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="open-1908-modal-btn" class="btn btn-primary btn-desktop-only">
+            Хроника 30 июня
+          </button>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-toggle"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer">
+        <nav class="mobile-drawer-links" aria-label="Мобильная навигация">
+          <a href="index.html" class="nav-link">Хронология</a>
+          <a href="hypotheses.html" class="nav-link">Гипотезы</a>
+          <a href="expeditions.html" class="nav-link is-active">Экспедиции</a>
+          <a href="archive.html" class="nav-link">Архив</a>
+        </nav>
+        <button type="button" id="mobile-open-1908-btn" class="btn btn-primary">
+          Хроника 30 июня
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-intro">
+        <div class="container">
+          <p class="editorial-kicker">ПОЛЕВЫЕ ИССЛЕДОВАНИЯ · 1927–2017</p>
+          <h1 class="page-intro-title">Экспедиции в район катастрофы</h1>
+          <p class="page-intro-lead">
+            Первые исследователи добрались до Подкаменной Тунгуски лишь через девятнадцать лет после
+            взрыва. Ниже представлена интерактивная схема ключевых участков эпицентра и досье
+            главных научных экспедиций.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container asymmetric-grid">
+          <div class="map-panel">
+            <p class="editorial-kicker">ИНТЕРАКТИВНАЯ СХЕМА РАЙОНА ВЫВАЛА</p>
+            <svg
+              class="map-svg"
+              viewBox="0 0 520 320"
+              role="img"
+              aria-label="Схематическая карта эпицентра Тунгусского взрыва и зоны вывала леса"
+            >
+              <!-- Топографические контуры и вывал «бабочкой» -->
+              <path
+                d="M 260 175 C 185 95, 95 110, 82 175 C 95 240, 185 255, 260 175 Z"
+                fill="rgba(154, 52, 18, 0.11)"
+                stroke="#C4BBA8"
+                stroke-width="1.2"
+              />
+              <path
+                d="M 260 175 C 335 95, 425 110, 438 175 C 425 240, 335 255, 260 175 Z"
+                fill="rgba(154, 52, 18, 0.11)"
+                stroke="#C4BBA8"
+                stroke-width="1.2"
+              />
+              <!-- Реки Хушмо и Кимчу -->
+              <path
+                d="M 35 255 Q 160 225 260 182 T 485 240"
+                fill="none"
+                stroke="#78716C"
+                stroke-width="1.5"
+                stroke-dasharray="4 3"
+              />
+              <path
+                d="M 190 35 Q 208 100 230 155"
+                fill="none"
+                stroke="#78716C"
+                stroke-width="1.5"
+                stroke-dasharray="4 3"
+              />
+              <!-- Ось траектории болида -->
+              <line
+                x1="448"
+                y1="286"
+                x2="132"
+                y2="92"
+                stroke="#9A3412"
+                stroke-width="1.2"
+                stroke-dasharray="6 4"
+              />
+
+              <!-- Интерактивные маркеры участков -->
+              <g
+                class="map-hotspot is-active"
+                data-zone="epicenter"
+                tabindex="0"
+                role="button"
+                aria-label="Эпицентр (Южное болото)"
+              >
+                <circle class="hotspot-ring" cx="260" cy="175" r="14"></circle>
+                <circle class="hotspot-core" cx="260" cy="175" r="5"></circle>
+                <text x="278" y="179" font-size="11" fill="#1C1917" font-family="IBM Plex Mono, monospace">
+                  Эпицентр
+                </text>
+              </g>
+
+              <g
+                class="map-hotspot"
+                data-zone="stoykovich"
+                tabindex="0"
+                role="button"
+                aria-label="Гора Стойковича и заимка Кулика"
+              >
+                <circle class="hotspot-ring" cx="235" cy="142" r="12"></circle>
+                <circle class="hotspot-core" cx="235" cy="142" r="4"></circle>
+                <text x="112" y="138" font-size="11" fill="#1C1917" font-family="IBM Plex Mono, monospace">
+                  Заимка Кулика
+                </text>
+              </g>
+
+              <g
+                class="map-hotspot"
+                data-zone="cheko"
+                tabindex="0"
+                role="button"
+                aria-label="Озеро Чеко"
+              >
+                <circle class="hotspot-ring" cx="215" cy="92" r="12"></circle>
+                <circle class="hotspot-core" cx="215" cy="92" r="4"></circle>
+                <text x="232" y="96" font-size="11" fill="#1C1917" font-family="IBM Plex Mono, monospace">
+                  Оз. Чеко
+                </text>
+              </g>
+
+              <g
+                class="map-hotspot"
+                data-zone="butterfly-wings"
+                tabindex="0"
+                role="button"
+                aria-label="Крылья вывала Бабочка"
+              >
+                <circle class="hotspot-ring" cx="355" cy="210" r="12"></circle>
+                <circle class="hotspot-core" cx="355" cy="210" r="4"></circle>
+                <text x="372" y="214" font-size="11" fill="#1C1917" font-family="IBM Plex Mono, monospace">
+                  Крыло вывала
+                </text>
+              </g>
+
+              <g
+                class="map-hotspot"
+                data-zone="vanavara"
+                tabindex="0"
+                role="button"
+                aria-label="Фактория Ванавара"
+              >
+                <circle class="hotspot-ring" cx="418" cy="272" r="12"></circle>
+                <circle class="hotspot-core" cx="418" cy="272" r="4"></circle>
+                <text x="330" y="294" font-size="11" fill="#1C1917" font-family="IBM Plex Mono, monospace">
+                  Ванавара (65 км)
+                </text>
+              </g>
+            </svg>
+
+            <div class="map-readout">
+              <p id="map-zone-coords" class="card-meta-date"></p>
+              <h3 id="map-zone-title" class="card-title"></h3>
+              <p id="map-zone-desc" class="card-summary"></p>
+            </div>
+          </div>
+
+          <div class="editorial-prose">
+            <h2 class="section-title">Трудный путь к центру катастрофы</h2>
+            <p class="drop-cap">
+              Леонид Алексеевич Кулик стал первым учёным, преодолевшим весеннее бездорожье Эвенкии,
+              чтобы увидеть картину катастрофы своими глазами. Избы «заимки Кулика» на реке Хушмо до
+              сих пор служат ориентиром в Тунгусском государственном природном заповеднике.
+            </p>
+            <p>
+              Во второй половине XX века исследования продолжили десятки добровольцев Томской
+              Комплексной самодеятельной экспедиции (КСЭ). Их многолетняя работа позволила создать
+              точную математическую карту направлений повала стволов и локализовать микросферулы в
+              слоях сфагнового торфа.
+            </p>
+            <p>
+              Нажмите на любую точку схемы слева, чтобы прочитать справку об участке и подсветить
+              связанную с ним полевую экспедицию ниже.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <h2 class="section-title">Хроника полевых экспедиций</h2>
+              <p class="section-subtitle">
+                Откройте любую карточку, чтобы просмотреть состав экспедиции, методы и итоги
+                исследований.
+              </p>
+            </div>
+          </div>
+
+          <div id="expeditions-grid" class="cards-grid cards-grid--two"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-note">
+          Тунгусский феномен · Архив 1908. Историко-научная хронология на чистом HTML, CSS и JS.
+        </p>
+        <nav class="footer-links" aria-label="Разделы архива">
+          <a href="index.html">Хронология</a>
+          <a href="hypotheses.html">Гипотезы</a>
+          <a href="expeditions.html">Экспедиции</a>
+          <a href="archive.html">Архив</a>
+        </nav>
+      </div>
+    </footer>
+
+    <div
+      id="event-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <span id="modal-kicker" class="modal-kicker"></span>
+          <button
+            type="button"
+            id="modal-close-btn"
+            class="modal-close-btn"
+            aria-label="Закрыть окно"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="modal-body">
+          <h2 id="modal-title" class="modal-title"></h2>
+          <p id="modal-meta" class="modal-meta"></p>
+          <div id="modal-media" class="modal-media"></div>
+          <p id="modal-text" class="modal-text"></p>
+          <div id="modal-quote-wrap"></div>
+          <dl id="modal-specs" class="modal-specs"></dl>
+        </div>
+        <div class="modal-footer">
+          <button type="button" id="modal-prev-btn" class="btn btn-ghost">← Предыдущая</button>
+          <button type="button" id="modal-next-btn" class="btn btn-secondary">Следующая →</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="src/js/pages.js"></script>
+  </body>
+</html>

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Архив свидетельств и фактов — Тунгусский феномен 1908</title>
+    <meta
+      name="description"
+      content="Показания очевидцев 1908 года, инструментальные барограммы и сейсмограммы, а также сводная таблица физических параметров Тунгусского взрыва."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/css/style.css" />
+  </head>
+  <body data-page="archive">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">Тунгуска · 1908</a>
+
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="index.html" class="nav-link">Хронология</a>
+          <a href="hypotheses.html" class="nav-link">Гипотезы</a>
+          <a href="expeditions.html" class="nav-link">Экспедиции</a>
+          <a href="archive.html" class="nav-link is-active">Архив</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="open-1908-modal-btn" class="btn btn-primary btn-desktop-only">
+            Хроника 30 июня
+          </button>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-toggle"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer">
+        <nav class="mobile-drawer-links" aria-label="Мобильная навигация">
+          <a href="index.html" class="nav-link">Хронология</a>
+          <a href="hypotheses.html" class="nav-link">Гипотезы</a>
+          <a href="expeditions.html" class="nav-link">Экспедиции</a>
+          <a href="archive.html" class="nav-link is-active">Архив</a>
+        </nav>
+        <button type="button" id="mobile-open-1908-btn" class="btn btn-primary">
+          Хроника 30 июня
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-intro">
+        <div class="container">
+          <p class="editorial-kicker">ДОКУМЕНТАЛЬНЫЕ ПЕРВОИСТОЧНИКИ · 1908</p>
+          <h1 class="page-intro-title">Свидетельства очевидцев и приборы</h1>
+          <p class="page-intro-lead">
+            Собранные опросные протоколы жителей Ванавары и эвенкийских стойбищ, а также
+            инструментальные данные мировых метеорологических и сейсмических станций лета 1908 года.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <h2 class="section-title">Поиск по архиву документов</h2>
+              <p class="section-subtitle">
+                Отфильтруйте показания очевидцев или инструментальные отчёты и откройте полный
+                текст документа во всплывающем окне.
+              </p>
+            </div>
+          </div>
+
+          <div class="search-toolbar">
+            <input
+              type="search"
+              id="archive-search"
+              class="search-input"
+              placeholder="Поиск по месту или ключевому слову (например: Ванавара, Иркутск, ожог)..."
+              aria-label="Поиск по архиву документов"
+            />
+            <div class="filter-bar" role="group" aria-label="Фильтр документов">
+              <button
+                type="button"
+                class="filter-tab is-active"
+                data-doc-filter="all"
+                aria-pressed="true"
+              >
+                Все записи
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-doc-filter="eyewitness"
+                aria-pressed="false"
+              >
+                Очевидцы
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-doc-filter="instrument"
+                aria-pressed="false"
+              >
+                Приборы
+              </button>
+            </div>
+          </div>
+
+          <div id="archive-grid" class="cards-grid cards-grid--two"></div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <h2 class="section-title">Сводная таблица физических параметров</h2>
+              <p class="section-subtitle">
+                Установленные величины энергии, масштаба вывала леса и географических координат
+                катастрофы.
+              </p>
+            </div>
+          </div>
+
+          <div class="data-table-wrap">
+            <table class="archival-table">
+              <thead>
+                <tr>
+                  <th scope="col">Параметр</th>
+                  <th scope="col">Значение</th>
+                  <th scope="col">Источник / метод определения</th>
+                </tr>
+              </thead>
+              <tbody id="metrics-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-note">
+          Тунгусский феномен · Архив 1908. Историко-научная хронология на чистом HTML, CSS и JS.
+        </p>
+        <nav class="footer-links" aria-label="Разделы архива">
+          <a href="/index.html">Хронология</a>
+          <a href="/hypotheses.html">Гипотезы</a>
+          <a href="/expeditions.html">Экспедиции</a>
+          <a href="/archive.html">Архив</a>
+        </nav>
+      </div>
+    </footer>
+
+    <div
+      id="event-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <span id="modal-kicker" class="modal-kicker"></span>
+          <button
+            type="button"
+            id="modal-close-btn"
+            class="modal-close-btn"
+            aria-label="Закрыть окно"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="modal-body">
+          <h2 id="modal-title" class="modal-title"></h2>
+          <p id="modal-meta" class="modal-meta"></p>
+          <div id="modal-media" class="modal-media"></div>
+          <p id="modal-text" class="modal-text"></p>
+          <div id="modal-quote-wrap"></div>
+          <dl id="modal-specs" class="modal-specs"></dl>
+        </div>
+        <div class="modal-footer">
+          <button type="button" id="modal-prev-btn" class="btn btn-ghost">← Предыдущая</button>
+          <button type="button" id="modal-next-btn" class="btn btn-secondary">Следующая →</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="src/js/pages.js"></script>
+  </body>
+</html>
